@@ -1,8 +1,19 @@
-# Simulador de Prótese de Mão controlado por EMG
+# Gêmeo Digital para Simulação e Controle de Próteses Mioelétricas em Tempo Real
 
-Uma rede neural convolucional (2D-CNN) classifica sinais de eletromiografia (EMG)
-da base **Ninapro DB1** em 15 gestos, e um simulador em Unity reproduz o gesto
-reconhecido em uma mão robótica 3D. A comunicação entre os dois é feita por UDP.
+Trabalho de Conclusão de Curso apresentado à **Universidade Paulista (UNIP)**, campus Araraquara,
+como requisito parcial para a obtenção do título de **Bacharel em Ciência da Computação** (2026).
+
+**Autoras**
+- Juliana Cristina Teixeira
+- Kundherlly Thifunny Xavier
+- Luana Martins Schwartz
+
+**Orientador:** Prof. Dr. André Luiz Ferraz Lourenço
+**Coorientador:** Prof. Dr. Noel Araujo Moreira
+
+Uma rede neural convolucional bidimensional (2D CNN) classifica 15 gestos da mão a partir de
+sinais de eletromiografia de superfície (sEMG) da base Ninapro DB1, e o gesto identificado é
+enviado por UDP a uma mão virtual 3D no Unity, que reproduz o movimento em tempo real.
 
 ```
 realtime_predictor.py  ──(UDP, porta 5005)──►  SimuladorProtese.exe
@@ -141,9 +152,18 @@ da pose correspondente: os cases seguem a ordem da foto do Ninapro (case 0 = B1,
 case 1 = B2, …) e os cases 15, 16 e 17 são, respectivamente, Repouso, B16 e B17.
 **Se a ordem das classes mudar no `Sort.py`, essa tabela precisa ser atualizada.**
 
+## Como citar
+TEIXEIRA, J. C.; XAVIER, K. T.; SCHWARTZ, L. M. **Gêmeo digital para simulação e controle de
+próteses mioelétricas em tempo real**. 2026. Trabalho de Conclusão de Curso (Bacharelado em
+Ciência da Computação) – Universidade Paulista, Araraquara, 2026.
+
 ## Créditos
-- Base de dados: Ninapro DB1 (Atzori et al.)
-- Código base de classificação: Louis Chapo-Saunders,
+- **Base de dados:** Ninapro DB1 (Atzori et al.). Os arquivos da base não estão incluídos;
+  baixe-os no site oficial: https://ninapro.hevs.ch/
+- **Código base de classificação:** Louis Chapo-Saunders,
   *Machine-Learning-Technologies-on-EMG-for-Hand-Gesture-Recognition*
-  (ver `python/README_original.md`)
-- Modelo da mão: HandyHandPack (Unity Asset Store)
+  (repositório original: https://github.com/louisc-s/Machine-Learning-Technologies-on-EMG-for-Hand-Gesture-Recognition; ver `python/README_original.md`).
+  Os arquivos `Functions.py` e `Sort.py` vêm desse código, com alterações das autoras;
+  os demais scripts foram desenvolvidos pelas autoras.
+- **Modelo da mão:** Handy Hands, da Switchboard Studios (Unity Asset Store). O pacote não está
+  incluído no código-fonte; o executável em *Releases* já contém o modelo compilado.
