@@ -8,7 +8,7 @@ como requisito parcial para a obtenção do título de **Bacharel em Ciência da
 - Kundherlly Thifunny Xavier
 - Luana Martins Schwartz
 
-**Orientador:** Prof. Dr. André Luiz Ferraz Lourenço
+**Orientador:** Prof. Dr. André Luiz Ferraz Lourenço<br>
 **Coorientador:** Prof. Dr. Noel Araujo Moreira
 
 Uma rede neural convolucional bidimensional (2D CNN) classifica 15 gestos da mão a partir de
